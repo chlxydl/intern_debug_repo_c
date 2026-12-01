@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Session 2 review 已通过：PR #2 head 精确匹配授权任务，artifact 内容正确，MERGEABLE/CLEAN；收口 metadata 已提交，按明确授权执行 squash merge 后确认恢复 Idle。
+Session 2 review 已通过：PR #3 精确对应 task_c0013_b_ced385a8e7c7，artifact 内容正确且 head 为 8d2b68ac9b110c5bbc0373719deef41cea1d1605，MERGEABLE/CLEAN；按明确授权发布收口后 squash merge 并恢复 Idle。
