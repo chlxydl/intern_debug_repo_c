@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-C0013 cycle b 的 artifact 已用 Write 创建并完成字节级内容校验；随本次提交发布至 PR #3 供 review，保持 Working/InProgress，不合并。
+Session 1 普通 Working checkpoint 已复核：任务分支干净且与 provider 同步，PR #3 为 OPEN、未合并，head 为 7c933ef7e45175f33da949e519f2a473f2e2762e；任务保持 Working/InProgress。
