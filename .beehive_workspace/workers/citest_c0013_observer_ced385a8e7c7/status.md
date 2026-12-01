@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-Session 1 普通 Working checkpoint：已复核业务文件精确内容不变，任务保持 Working，PR #1 保持 OPEN 且未合入。
+Session 2 普通 Working checkpoint：已复核业务文件精确内容不变，任务保持 Working，PR #1 保持 OPEN 且未合入。
