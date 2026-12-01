@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-已创建并接收任务；PR #2 开放。artifact 内容已精确校验，随本次工作提交供 review，等待主管批准 merge。
+已完成 Session 1 普通 Working checkpoint：复核任务分支工作区干净、PR #2 为 OPEN 且 head 为 b70d833eba7ca4d33fdd4e67efb87130c07ab92d；保留 Working/InProgress，未合并。
