@@ -1,9 +1,13 @@
 # task_c0013_observer_ced385a8e7c7 History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Session 0
 
 Task created: add file c0013_observer_ced385a8e7c7.txt with content BEEHIVE_CI_C0013_OBSERVER_CED385A8E7C7.
 
 Accepted by citest_c0013_observer_ced385a8e7c7. Task branch `citest_c0013_observer_ced385a8e7c7/task_c0013_observer_ced385a8e7c7` pushed; PR https://github.com/chlxydl/intern_debug_repo_c/pull/1 verified OPEN against `master`. Implementation is in progress.
+
+## Session 1
+
+Ran the authorized ordinary Working checkpoint for the Stop-hook integration probe. Verified the business file content is unchanged, the task remains Working, and PR #1 remains OPEN and unmerged. Updated the three required checkpoint metadata files without changing the business delivery.
