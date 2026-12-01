@@ -1,14 +1,14 @@
 # citest_c0013_observer_ced385a8e7c7 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0013_observer_ced385a8e7c7,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/1 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_observer_ced385a8e7c7 |
-| Status | Working |
-| Current Task | task_c0013_observer_ced385a8e7c7 |
-| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/1 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-Session 2 普通 Working checkpoint：已复核业务文件精确内容不变，任务保持 Working，PR #1 保持 OPEN 且未合入。
+Session 3：收到明确合入授权，已复核业务文件与 PR 范围，正在完成 PR #1 合入和任务收口；收口后恢复 Idle。
