@@ -1,14 +1,14 @@
 # citest_c0013_main_ced385a8e7c7 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0013_a_ced385a8e7c7,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/2 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_ced385a8e7c7 |
-| Status | Working |
-| Current Task | task_c0013_a_ced385a8e7c7 |
-| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/2 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
-已完成 Session 1 普通 Working checkpoint：复核任务分支工作区干净、PR #2 为 OPEN 且 head 为 b70d833eba7ca4d33fdd4e67efb87130c07ab92d；保留 Working/InProgress，未合并。
+Session 2 review 已通过：PR #2 head 精确匹配授权任务，artifact 内容正确，MERGEABLE/CLEAN；收口 metadata 已提交，按明确授权执行 squash merge 后确认恢复 Idle。
