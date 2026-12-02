@@ -1,12 +1,13 @@
 # citest_c0013_main_dc950c3e1225 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_a_dc950c3e1225,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/8 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_dc950c3e1225 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_a_dc950c3e1225 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/8 |
 
 ## 最近进展
+- 2026-12-02: Created the task definition and accepted task_c0013_a_dc950c3e1225 through PR https://github.com/chlxydl/intern_debug_repo_c/pull/8. Preparing the exact artifact for review; integration is not authorized.
