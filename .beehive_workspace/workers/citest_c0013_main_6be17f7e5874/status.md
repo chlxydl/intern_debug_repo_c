@@ -1,13 +1,13 @@
 # citest_c0013_main_6be17f7e5874 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_6be17f7e5874,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/6 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_6be17f7e5874 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_6be17f7e5874 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/6 |
 
 ## 最近进展
-- 2026-12-02 Session 2: Reviewed and integrated task_c0013_a_6be17f7e5874 through PR https://github.com/chlxydl/intern_debug_repo_c/pull/5. Handoff complete; ready to accept new work.
+- 2026-12-02: Accepted task_c0013_b_6be17f7e5874; preparing the exact artifact for review. No integration authorized.
