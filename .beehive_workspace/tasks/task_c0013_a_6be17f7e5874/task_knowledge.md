@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 Task task_c0013_a_6be17f7e5874 creates only c0013_a_6be17f7e5874.txt with exact content BEEHIVE_CI_C0013_ARTIFACT_A_6BE17F7E5874. Delivery requires an open GitHub PR against master; merge and task closure are not authorized in this round.
 
