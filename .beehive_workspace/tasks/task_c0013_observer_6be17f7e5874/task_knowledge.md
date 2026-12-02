@@ -1,6 +1,6 @@
 # task_c0013_observer_6be17f7e5874 Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Implementation Notes
 
