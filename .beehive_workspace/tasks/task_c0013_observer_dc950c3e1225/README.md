@@ -1,6 +1,6 @@
 # task_c0013_observer_dc950c3e1225
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_c0013_observer_dc950c3e1225 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0013_observer_dc950c3e1225 -->
 
 ## 任务描述
 
