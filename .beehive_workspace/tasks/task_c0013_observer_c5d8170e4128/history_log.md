@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Session 0
 
@@ -13,3 +13,7 @@ Accepted by citest_c0013_observer_c5d8170e4128 on branch `citest_c0013_observer_
 ## 2026-12-04 Delivery
 
 Added marker file `c0013_observer_c5d8170e4128.txt` using the file-writing tool. Byte-exact validation passed: 38 bytes and no trailing newline. `git diff --check` passed. Product commit `579292f` is pushed to the task branch; PR #10 contains the delivery and is not merged.
+
+## Session 1
+
+2026-12-04: Ordinary Working checkpoint. Rechecked committed marker content and clean task worktree; hosted PR #10 readback is OPEN and unmerged, targeting `master`. No product changes and no integration. Task remains Working awaiting review.

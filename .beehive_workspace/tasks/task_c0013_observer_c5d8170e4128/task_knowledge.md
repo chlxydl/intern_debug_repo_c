@@ -1,10 +1,11 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Implementation Notes
 
 Single marker file at repository root with exact requested content (no trailing newline).
 Delivery must be reviewed through a pull request; merge requires supervisor approval.
 Delivery PR: https://github.com/chlxydl/intern_debug_repo_c/pull/10 (OPEN; reviewer integration pending explicit approval).
-Verification: exact marker bytes (38 bytes, no trailing newline) and `git diff --check` passed before commit; final hosted PR diff will be read back before reporting ready.
+Verification: exact marker bytes (38 bytes, no trailing newline) and `git diff --check master...HEAD` passed. Hosted PR diff and identity were verified before review delivery.
+Session 1 checkpoint: PR #10 remains OPEN and unmerged; no new product knowledge.
