@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Session 0
 
@@ -21,3 +21,9 @@ Task created for cycle a: add root marker file `j0013_a_c5d8170e4128.txt` with t
 
 - Ran the authorized Stop-hook integration probe checkpoint without changing product content.
 - PR https://github.com/chlxydl/intern_debug_repo_c/pull/14 remains OPEN; task stays Working and InProgress. No integration performed.
+
+## Session 2 — 2026-12-04 — review, integration, and handoff
+
+- Supervisor explicitly authorized review and integration of task_j0013_a_c5d8170e4128.
+- Reviewed PR https://github.com/chlxydl/intern_debug_repo_c/pull/14: only the exact 40-byte artifact and this task's permitted metadata changed.
+- Closeout metadata prepared for squash merge: task Completed and worker returning to Idle with no current task or PR.
