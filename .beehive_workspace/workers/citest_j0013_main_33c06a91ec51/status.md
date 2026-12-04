@@ -1,12 +1,14 @@
 # citest_j0013_main_33c06a91ec51 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_a_33c06a91ec51,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/20 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_33c06a91ec51 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0013_a_33c06a91ec51 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/20 |
 
 ## 最近进展
+
+Accepted task_j0013_a_33c06a91ec51 on branch `citest_j0013_main_33c06a91ec51/task_j0013_a_33c06a91ec51`; PR #20 is open for review.
