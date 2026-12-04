@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Implementation Notes
 
@@ -10,3 +10,4 @@ Acceptance PR: https://github.com/chlxydl/intern_debug_repo_c/pull/13.
 Delivery verification: root marker file is 38 bytes, exact content, and has no trailing newline.
 PR #13 remains open and unmerged pending review.
 Session 1 checkpoint: marker content and PR state were reverified; no new implementation knowledge.
+Session 2 checkpoint: marker content and PR state were reverified; no new implementation knowledge.

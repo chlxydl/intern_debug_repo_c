@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-2026-12-04 Session 1: 普通 Working checkpoint 已完成；复核 38 字节精确内容与干净工作树，PR #13 保持 OPEN 且未合并。
+2026-12-04 Session 2: 普通 Working checkpoint 已完成；复核 38 字节精确内容与干净工作树，PR #13 保持 OPEN 且未合并。
