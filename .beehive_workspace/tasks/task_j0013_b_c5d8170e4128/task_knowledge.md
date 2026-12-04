@@ -8,3 +8,4 @@ The delivery is a single root-level marker file whose bytes must match the exact
 
 - Accepted on branch `citest_j0013_main_c5d8170e4128/task_j0013_b_c5d8170e4128`.
 - Review delivery: PR https://github.com/chlxydl/intern_debug_repo_c/pull/15.
+- Artifact verified as exactly 40 bytes with no trailing newline; delivery is ready for review without integration.

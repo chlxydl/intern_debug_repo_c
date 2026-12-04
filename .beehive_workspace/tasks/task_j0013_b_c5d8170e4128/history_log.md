@@ -11,3 +11,8 @@ Task created for cycle b: add root marker file `j0013_b_c5d8170e4128.txt` with t
 - Branch: `citest_j0013_main_c5d8170e4128/task_j0013_b_c5d8170e4128`
 - PR: https://github.com/chlxydl/intern_debug_repo_c/pull/15
 - Status set to Working and task set to InProgress. Session remains 0 for acceptance.
+
+## 2026-12-04 — delivery ready for review
+
+- Added root marker file `j0013_b_c5d8170e4128.txt` with the exact required content and no trailing newline.
+- PR https://github.com/chlxydl/intern_debug_repo_c/pull/15 remains open and ready for review. No merge or task closure performed.
