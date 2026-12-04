@@ -2,13 +2,13 @@
   "kind": "workspace",
   "version": 2,
   "schema": "beehive.workspace.v2",
-  "workspace_alias": "ci_c0017_64fb3e02dd2a",
-  "display_name": "citest_c0017_20261204_101859_49dcb055_2be9e7700e",
+  "workspace_alias": "ci_f0003_7bfdd5e38864",
+  "display_name": "citest_f0003_20261204_192856_eef6f22a_daf9a1c8e8",
   "provider": "github",
   "provider_binding": {
     "provider": "github",
-    "workspace_alias": "ci_c0017_64fb3e02dd2a",
-    "repo_root": "/opt/beehive-ci/state/state/v1/ci_c0017_64fb3e02dd2a/source",
+    "workspace_alias": "ci_f0003_7bfdd5e38864",
+    "repo_root": "/opt/beehive-ci/state/state/v1/ci_f0003_7bfdd5e38864/source",
     "remote_name": "remote-0",
     "remote_url": "git@github.com:chlxydl/intern_debug_repo_c.git",
     "binding_ref": "github:chlxydl/intern_debug_repo_c",
@@ -63,7 +63,7 @@
   "repo_url": "git@github.com:chlxydl/intern_debug_repo_c.git",
   "source_kind": "remote",
   "source_address": "git@github.com:chlxydl/intern_debug_repo_c.git",
-  "local_path": "/opt/beehive-ci/state/state/v1/ci_c0017_64fb3e02dd2a/source",
+  "local_path": "/opt/beehive-ci/state/state/v1/ci_f0003_7bfdd5e38864/source",
   "metadata_mode": "repo_dotdir",
   "metadata_branch": "",
   "metadata_cache_path": "",
@@ -71,6 +71,6 @@
   "user_visible": true,
   "local_enabled": true,
   "generation": 1,
-  "repo_root": "/opt/beehive-ci/state/state/v1/ci_c0017_64fb3e02dd2a/source",
-  "metadata_path": "/opt/beehive-ci/state/state/v1/ci_c0017_64fb3e02dd2a/source/.beehive_workspace"
+  "repo_root": "/opt/beehive-ci/state/state/v1/ci_f0003_7bfdd5e38864/source",
+  "metadata_path": "/opt/beehive-ci/state/state/v1/ci_f0003_7bfdd5e38864/source/.beehive_workspace"
 }
