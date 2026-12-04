@@ -12,3 +12,9 @@
 
 - Task branch: `citest_j0013_observer_33c06a91ec51/task_j0013_observer_33c06a91ec51`
 - Pull request: https://github.com/chlxydl/intern_debug_repo_c/pull/19
+
+## Verification
+
+- Product commit: `54dbcc77d61a9412a042fd656aaec9b7b24e8268`
+- File size: 38 bytes, with no trailing newline.
+- SHA-256: `e1807ccb3a553e7b915a4459d7f8ec0fe2bb3e0af83b024b90e78ef9e181be9c`
