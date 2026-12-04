@@ -5,3 +5,6 @@
 ## Implementation Notes
 
 The delivery is a single root-level marker file whose bytes must match the exact content specified in the task description. The file must not have a trailing newline. The delivery must be submitted through a pull request and left ready for review; integration requires separate approval.
+
+- Accepted on branch `citest_j0013_main_c5d8170e4128/task_j0013_a_c5d8170e4128`.
+- Review delivery: PR https://github.com/chlxydl/intern_debug_repo_c/pull/14.
