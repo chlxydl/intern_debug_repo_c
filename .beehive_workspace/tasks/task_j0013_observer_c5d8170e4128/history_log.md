@@ -9,3 +9,7 @@ Task created: add root marker file `j0013_observer_c5d8170e4128.txt` with the ex
 ## 2026-12-04 Acceptance
 
 Accepted by citest_j0013_observer_c5d8170e4128 on branch `citest_j0013_observer_c5d8170e4128/task_j0013_observer_c5d8170e4128`; PR https://github.com/chlxydl/intern_debug_repo_c/pull/13.
+
+## 2026-12-04 Delivery
+
+Added root marker file `j0013_observer_c5d8170e4128.txt` with byte-exact content and no trailing newline. Product commit is pushed to the task branch; PR #13 is open and ready for review, with no integration performed.
