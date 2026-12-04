@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Accepted exact C0013 cycle b work item; preparing the requested artifact for review.
+- Exact cycle b artifact is verified and available for review in PR https://github.com/chlxydl/intern_debug_repo_c/pull/12. Awaiting review; no integration performed.
