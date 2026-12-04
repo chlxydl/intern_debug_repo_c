@@ -1,0 +1,8 @@
+# Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Implementation Notes
+
+The delivery is a single root-level marker file whose bytes must match the exact content specified in the task description.
+The delivery must be submitted through a pull request and left ready for review; integration requires separate approval.
