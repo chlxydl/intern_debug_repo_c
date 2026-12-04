@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Session 0
 
@@ -16,3 +16,8 @@ Task created for cycle b: add root marker file `j0013_b_c5d8170e4128.txt` with t
 
 - Added root marker file `j0013_b_c5d8170e4128.txt` with the exact required content and no trailing newline.
 - PR https://github.com/chlxydl/intern_debug_repo_c/pull/15 remains open and ready for review. No merge or task closure performed.
+
+## Session 1 — 2026-12-04 — ordinary Working checkpoint
+
+- Ran the authorized Stop-hook integration probe checkpoint without changing product content.
+- PR https://github.com/chlxydl/intern_debug_repo_c/pull/15 remains OPEN; task stays Working and InProgress. No integration performed.
