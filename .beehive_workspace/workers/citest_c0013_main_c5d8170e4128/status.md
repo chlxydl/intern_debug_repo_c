@@ -11,4 +11,4 @@
 
 ## 最近进展
 
-- Session 2 review and handoff: exact artifact and task metadata verified; task Completed and ready to accept new work after PR integration.
+- Session 2 review and handoff: exact cycle b artifact and task metadata verified; task Completed and ready to accept new work after PR integration.
