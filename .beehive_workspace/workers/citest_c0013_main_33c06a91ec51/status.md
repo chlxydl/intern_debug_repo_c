@@ -1,14 +1,14 @@
 # citest_c0013_main_33c06a91ec51 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
+<!-- METADATA:STATUS=Working,TASK=task_c0013_b_33c06a91ec51,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/18 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0013_main_33c06a91ec51 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0013_b_33c06a91ec51 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/18 |
 
 ## 最近进展
 
-- 2026-12-04：task_c0013_a_33c06a91ec51 已完成审查；授权后通过 PR #17 集成，任务收口，Worker 恢复 Idle，可接受新工作。
+- 2026-12-04：接受 task_c0013_b_33c06a91ec51，已创建 PR #18，准备交付指定 cycle b artifact。
