@@ -12,4 +12,4 @@
 ## 最近进展
 
 - 已接受 task_j0024_b_3c5e149976cf，创建任务分支并打开 base=master 的 OPEN PR。
-- 已提交业务文件 j0024-b-3c5e149976cf.txt，任务已进入 ReadyForReview，等待 Team Lead 审查。
+- 已提交业务文件 j0024-b-3c5e149976cf.txt，任务保持 InProgress，等待 Team Lead 审查。
