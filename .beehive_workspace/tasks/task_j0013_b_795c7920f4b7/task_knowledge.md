@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Overview
 
@@ -14,3 +14,4 @@ Deliver one exact J0013 cycle b artifact through a reviewable pull request.
 - Delivery branch: `citest_j0013_main_795c7920f4b7/task_j0013_b_795c7920f4b7`
 - Review PR: https://github.com/chlxydl/intern_debug_repo_c/pull/27
 - Verified artifact size: 40 bytes; SHA-256: `cbb6936886c6af5dc016f0eb8d1c1150b622e3b28c0fdb40d0d14c786b09e3fc`
+- Session 1 checkpoint: artifact and PR #27 remain review-ready; task stays Working and the PR stays OPEN without integration.
