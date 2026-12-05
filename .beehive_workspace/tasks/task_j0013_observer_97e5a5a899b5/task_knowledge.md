@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Scope
 
@@ -20,3 +20,7 @@
 - SHA-256: `b9a89ab95ad66faa55b136841c13d1a180469e8a88dbc5616cc7e79a426ba25d`
 - Session 1 ordinary checkpoint made no product changes and kept PR #28 open.
 - Session 2 ordinary checkpoint made no product changes and kept PR #28 open.
+
+## Completion
+
+- Session 3 closeout: the supervisor authorized integration; the exact delivery was reviewed and handed off through PR #28, then the Worker returned to Idle.

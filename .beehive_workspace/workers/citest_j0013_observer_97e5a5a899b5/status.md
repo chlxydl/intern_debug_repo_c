@@ -1,13 +1,13 @@
 # citest_j0013_observer_97e5a5a899b5 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_j0013_observer_97e5a5a899b5,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/28 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_observer_97e5a5a899b5 |
-| Status | Working |
-| Current Task | task_j0013_observer_97e5a5a899b5 |
-| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/28 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
 
@@ -15,3 +15,4 @@
 - 2026-12-05：观察者标记文件已提交并推送；PR #28 保持开放，等待审核，尚未合并。
 - 2026-12-05：Session 1 普通检查点完成；复核交付文件与 PR #28，任务保持 Working，PR 保持 OPEN，未执行集成。
 - 2026-12-05：Session 2 普通检查点完成；复核交付文件与 PR #28，任务保持 Working，PR 保持 OPEN，未执行集成。
+- 2026-12-05：Session 3 收到明确集成授权；完成交付复核与任务收口，squash 合并 PR #28 后返回 Idle。

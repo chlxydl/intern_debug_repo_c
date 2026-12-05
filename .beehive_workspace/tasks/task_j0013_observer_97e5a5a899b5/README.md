@@ -1,6 +1,6 @@
 # task_j0013_observer_97e5a5a899b5
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_observer_97e5a5a899b5 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_observer_97e5a5a899b5 -->
 
 ## Task Description
 
