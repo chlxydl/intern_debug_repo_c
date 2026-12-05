@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Scope
 
@@ -19,3 +19,4 @@
 - File size: 38 bytes, with no trailing newline.
 - SHA-256: `b9a89ab95ad66faa55b136841c13d1a180469e8a88dbc5616cc7e79a426ba25d`
 - Session 1 ordinary checkpoint made no product changes and kept PR #28 open.
+- Session 2 ordinary checkpoint made no product changes and kept PR #28 open.
