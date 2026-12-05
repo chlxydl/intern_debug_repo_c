@@ -10,3 +10,4 @@
 - 仅允许修改指定业务文件，基线为创建任务时的当前 `master`。
 - 任务分支：`citest_j0024_3c5e149976cf_worker_2/task_j0024_b_3c5e149976cf`
 - PR：https://github.com/chlxydl/intern_debug_repo_c/pull/22
+- 已交付：`j0024-b-3c5e149976cf.txt` 包含必需标记，PR 保持 OPEN，等待审查。
