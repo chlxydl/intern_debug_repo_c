@@ -1,6 +1,6 @@
 # task_j0013_a_97e5a5a899b5 knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Contract
 
@@ -11,3 +11,4 @@
 - Review PR: https://github.com/chlxydl/intern_debug_repo_c/pull/29
 - Integration: not authorized in this cycle; keep the delivery available for review in an open pull request.
 - Delivery state: artifact committed and pushed; PR #29 remains OPEN and unmerged for review.
+- Session 1 checkpoint: delivery remains ready for review; no integration has been performed.
