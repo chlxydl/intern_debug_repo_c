@@ -5,3 +5,4 @@
 ## Session 0
 
 - Created and assigned to `citest_j0013_main_97e5a5a899b5` for J0013 cycle a.
+- Accepted by `citest_j0013_main_97e5a5a899b5`; opened PR https://github.com/chlxydl/intern_debug_repo_c/pull/29 from the task branch.

@@ -7,4 +7,6 @@
 - Assignee: `citest_j0013_main_97e5a5a899b5`
 - Delivery file: `j0013_a_97e5a5a899b5.txt`
 - Delivery content: `BEEHIVE_CI_J0013_ARTIFACT_A_97E5A5A899B5`
+- Delivery branch: `citest_j0013_main_97e5a5a899b5/task_j0013_a_97e5a5a899b5`
+- Review PR: https://github.com/chlxydl/intern_debug_repo_c/pull/29
 - Integration: not authorized in this cycle; keep the delivery available for review in an open pull request.

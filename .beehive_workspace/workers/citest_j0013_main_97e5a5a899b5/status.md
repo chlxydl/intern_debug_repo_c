@@ -1,12 +1,14 @@
 # citest_j0013_main_97e5a5a899b5 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_a_97e5a5a899b5,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/29 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_97e5a5a899b5 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0013_a_97e5a5a899b5 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/29 |
 
 ## 最近进展
+
+- 接受 J0013 cycle a 任务，创建任务分支与 OPEN PR #29。
