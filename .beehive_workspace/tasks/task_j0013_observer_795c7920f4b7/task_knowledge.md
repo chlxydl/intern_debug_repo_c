@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=2 -->
+<!-- METADATA:SESSION=3 -->
 
 ## Scope
 
@@ -21,3 +21,7 @@
 - PR #25 is OPEN and awaiting review; no integration has been performed.
 - Session 1 ordinary checkpoint made no product changes and kept PR #25 open.
 - Session 2 ordinary checkpoint made no product changes and kept PR #25 open.
+
+## Completion
+
+- Session 3 closeout: the supervisor authorized integration; the exact delivery was reviewed and handed off through PR #25, then the Worker returned to Idle.
