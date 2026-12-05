@@ -1,0 +1,13 @@
+# task_j0013_a_795c7920f4b7
+
+<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_main_795c7920f4b7 -->
+
+## Task Description
+
+Add the J0013 cycle a artifact file and make it available for review without integration.
+
+## Requirements
+
+- Create file: `j0013_a_795c7920f4b7.txt`
+- Content: exactly `BEEHIVE_CI_J0013_ARTIFACT_A_795C7920F4B7`
+- Deliver through a GitHub Pull Request before integration
