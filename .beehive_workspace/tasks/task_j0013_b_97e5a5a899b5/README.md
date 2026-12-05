@@ -1,6 +1,6 @@
 # task_j0013_b_97e5a5a899b5
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_main_97e5a5a899b5 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_main_97e5a5a899b5 -->
 
 ## Summary
 
