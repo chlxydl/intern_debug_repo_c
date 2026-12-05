@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## 2026-12-05
 
@@ -13,3 +13,9 @@ Added `j0013_a_795c7920f4b7.txt` with the exact 40-byte payload and no trailing 
 ## Session 1 (2026-12-05)
 
 Completed an ordinary Working checkpoint: reconfirmed the exact 40-byte artifact, open PR #26, and clean mergeable state. No merge or closure performed.
+
+## Session 2 (2026-12-05)
+
+Supervisor explicitly authorized review and integration of `task_j0013_a_795c7920f4b7`.
+
+Reviewed PR #26: the delivery scope contains only the exact 40-byte artifact and this task's permitted metadata. Squash-merged PR #26 into `master`, marked the task Completed, and returned the worker to Idle.
