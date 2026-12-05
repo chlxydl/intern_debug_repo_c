@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## 2026-12-05 Task Created
 
@@ -20,6 +20,12 @@
 - Pushed the task branch and kept PR #25 open for review without integration.
 
 ## 2026-12-05 Session 1 Ordinary Checkpoint
+
+- Confirmed the worktree was clean and the task branch matched the remote before the checkpoint update.
+- Rechecked the delivered anchor file and confirmed PR #25 remained OPEN.
+- Updated only Worker status, task history, and task knowledge; no product change was made.
+
+## 2026-12-05 Session 2 Ordinary Checkpoint
 
 - Confirmed the worktree was clean and the task branch matched the remote before the checkpoint update.
 - Rechecked the delivered anchor file and confirmed PR #25 remained OPEN.

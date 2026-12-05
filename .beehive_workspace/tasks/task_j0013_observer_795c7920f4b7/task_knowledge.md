@@ -1,6 +1,6 @@
 # Task Knowledge
 
-<!-- METADATA:SESSION=1 -->
+<!-- METADATA:SESSION=2 -->
 
 ## Scope
 
@@ -20,3 +20,4 @@
 - SHA-256: `b053d7528f47db44b5450eb2beca0ee685529ef62e67292a337f3bf95dcf7575`
 - PR #25 is OPEN and awaiting review; no integration has been performed.
 - Session 1 ordinary checkpoint made no product changes and kept PR #25 open.
+- Session 2 ordinary checkpoint made no product changes and kept PR #25 open.
