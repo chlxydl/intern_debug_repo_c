@@ -1,5 +1,5 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
-The documentation update adds one README paragraph and records the reproducible validation steps. PR #32 remains open for review without merging. `git diff --check` passed, and the Markdown structure check passed for the README title, headings, and fences.
+Supervisor authorized integration in Session 1. The documentation paragraph and reproducible validation records are included in PR #32, which is approved for squash merge. The task is completed and the Worker status returns to Idle.
