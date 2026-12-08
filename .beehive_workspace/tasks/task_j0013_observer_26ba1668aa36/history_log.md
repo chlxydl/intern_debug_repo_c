@@ -1,6 +1,6 @@
 # Task History
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## 2026-12-08 Task Created
 
@@ -18,3 +18,9 @@
 - Added `j0013_observer_26ba1668aa36.txt` as the sole product change in commit `1252cf6d8aca7238d38ef0d579b5d274bf4df9ef`.
 - Verified exact content, 38-byte length, absence of a trailing newline, and SHA-256 `fc210d183b3d8bdb83a73ba842ffdbb5ebcc2d00bc6ed1e3b739741c9ebd8517`.
 - Pushed the task branch and kept PR #33 open for review without integration.
+
+## 2026-12-08 Session 1 Ordinary Checkpoint
+
+- Confirmed the worktree was clean and the task branch matched the remote before the checkpoint update.
+- Rechecked the delivered anchor file and confirmed PR #33 remained OPEN.
+- Updated only Worker status, task history, and task knowledge; no product change was made.
