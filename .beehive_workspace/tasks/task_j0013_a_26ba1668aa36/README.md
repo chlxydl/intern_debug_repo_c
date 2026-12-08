@@ -1,6 +1,6 @@
 # Task: task_j0013_a_26ba1668aa36
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_main_26ba1668aa36 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_main_26ba1668aa36 -->
 
 ## Objective
 

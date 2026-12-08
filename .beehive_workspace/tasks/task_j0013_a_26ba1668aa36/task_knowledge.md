@@ -10,4 +10,5 @@
 ## Execution
 
 - Source branch: `citest_j0013_main_26ba1668aa36/task_j0013_a_26ba1668aa36`.
+- Pull Request: #34, targeting `master` and verified OPEN before acceptance.
 - Delivery is complete when the artifact is committed and pushed and the pull request is verified OPEN against `master`.
