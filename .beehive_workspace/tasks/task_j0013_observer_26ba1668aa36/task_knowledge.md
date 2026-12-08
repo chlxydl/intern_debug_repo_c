@@ -12,3 +12,8 @@
 
 - Use the exact task directory and branch name derived from `task_j0013_observer_26ba1668aa36`.
 - Do not merge or otherwise integrate the delivery without explicit authorization.
+
+## Review Tracking
+
+- Task branch: `citest_j0013_observer_26ba1668aa36/task_j0013_observer_26ba1668aa36`
+- Pull request: https://github.com/chlxydl/intern_debug_repo_c/pull/33
