@@ -1,0 +1,13 @@
+# task_j0013_a_26ba1668aa36 Task Knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+## Scope
+
+- The product change is one root-level text artifact with exact content.
+- The task must remain Working with its pull request open and unmerged.
+
+## Execution
+
+- Source branch: `citest_j0013_main_26ba1668aa36/task_j0013_a_26ba1668aa36`.
+- Delivery is complete when the artifact is committed and pushed and the pull request is verified OPEN against `master`.
