@@ -7,3 +7,5 @@
 - Created the task definition and assigned it to `citest_j0013_main_26ba1668aa36`.
 - Accepted by `citest_j0013_main_26ba1668aa36` on the task branch.
 - Created Pull Request #34 and verified it is OPEN against `master`.
+- Added the exact-content artifact, verified its bytes and `git diff --check`, and pushed it to the task branch.
+- Pull Request #34 remains OPEN and unmerged for review.
