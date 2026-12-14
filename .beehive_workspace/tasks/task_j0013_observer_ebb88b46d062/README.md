@@ -1,6 +1,6 @@
 # task_j0013_observer_ebb88b46d062
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0013_observer_ebb88b46d062 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0013_observer_ebb88b46d062 -->
 
 ## Goal
 
@@ -15,4 +15,4 @@ Add `j0013_observer_ebb88b46d062.txt` at the repository root containing exactly 
 ## Delivery
 
 - Pull request: https://github.com/chlxydl/intern_debug_repo_c/pull/36
-- Status: ready for review; intentionally left open without merging.
+- Status: integration authorized and completed through the hosted request.
