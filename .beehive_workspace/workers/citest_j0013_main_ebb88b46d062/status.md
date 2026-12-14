@@ -1,12 +1,14 @@
 # citest_j0013_main_ebb88b46d062 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0013_a_ebb88b46d062,PR=https://github.com/chlxydl/intern_debug_repo_c/pull/37 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0013_main_ebb88b46d062 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0013_a_ebb88b46d062 |
+| PR | https://github.com/chlxydl/intern_debug_repo_c/pull/37 |
 
 ## 最近进展
+
+- 2026-12-14：接受 task_j0013_a_ebb88b46d062，进入 Working/InProgress。PR https://github.com/chlxydl/intern_debug_repo_c/pull/37 已创建并 OPEN。
