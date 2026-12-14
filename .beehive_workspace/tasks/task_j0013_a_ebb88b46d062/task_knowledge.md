@@ -8,3 +8,4 @@ The delivery is a single root-level marker file whose bytes must match the exact
 
 - Accepted on branch `citest_j0013_main_ebb88b46d062/task_j0013_a_ebb88b46d062`.
 - Review delivery: PR https://github.com/chlxydl/intern_debug_repo_c/pull/37.
+- 2026-12-14: delivery added root file `j0013_a_ebb88b46d062.txt` with exactly `BEEHIVE_CI_J0013_ARTIFACT_A_EBB88B46D062` (40 bytes, no trailing newline); PR remains OPEN and ready for review without integration.
