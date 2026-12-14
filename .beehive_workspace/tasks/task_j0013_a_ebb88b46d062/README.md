@@ -1,0 +1,14 @@
+# task_j0013_a_ebb88b46d062
+
+<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0013_main_ebb88b46d062 -->
+
+## Task Description
+
+Add file `j0013_a_ebb88b46d062.txt` containing exactly `BEEHIVE_CI_J0013_ARTIFACT_A_EBB88B46D062`.
+
+## Acceptance Criteria
+
+- File `j0013_a_ebb88b46d062.txt` is created in the repository root.
+- File contains exactly the requested marker text, with no trailing newline.
+- Changes are committed and pushed to the task branch.
+- A pull request is created and ready for review, without integration.
