@@ -11,3 +11,8 @@ Add `j0013_observer_ebb88b46d062.txt` at the repository root containing exactly 
 - The file exists on the task branch with exactly the requested bytes.
 - The delivery is available for review through an open pull request.
 - No integration or merge occurs before explicit authorization.
+
+## Delivery
+
+- Pull request: https://github.com/chlxydl/intern_debug_repo_c/pull/36
+- Status: ready for review; intentionally left open without merging.
