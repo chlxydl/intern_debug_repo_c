@@ -1,6 +1,6 @@
 # task_j0013_observer_ebb88b46d062 - Knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 ## Constraints
 
@@ -12,3 +12,4 @@
 
 - The requested root file is committed with exact content and is available for review on PR #36.
 - Integration remains intentionally pending explicit authorization.
+- Session 1 confirmed the delivery remains ready for review with no product or integration change.
